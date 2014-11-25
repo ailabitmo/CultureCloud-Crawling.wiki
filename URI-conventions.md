@@ -8,4 +8,4 @@
 |`E21_Person`|`rm-lod:person/$person_id`|
 |`E82_Actor_Appellation`|`rm-lod:author/$author_id/appellation/$appellation_id`|
 
-Based on this file: https://github.com/ailabitmo/rm-lod/blob/ca3a3d41b564b86612d83b4566d96d43e848eeeb/rmGalleryCrawler/artwork_example.ttl
+Based on this file: https://github.com/ailabitmo/rm-lod/blob/2120da4b1a3881d693d732b3fe2d7846f6499c0f/rmGalleryCrawler/artwork_example.ttl
