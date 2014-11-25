@@ -1,4 +1,5 @@
 Based on this file https://github.com/ailabitmo/rm-lod/blob/736169cba58a4e981cbb77957cc0f46c1afd29ba/rmGalleryCrawler/bm_thesauri.ttl
+
 | Class | URI  |
 |:------|:-----|
 |`E38_Image`|`rm-lod:image/$image_id`|
