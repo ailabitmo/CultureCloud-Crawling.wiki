@@ -8,6 +8,11 @@
 |`E21_Person`|`rm-lod:author/$author_id`|
 |`E82_Actor_Appellation`|`rm-lod:author/$author_id/appellation/$appellation_id`|
 
+|``|``|
+|``|``|
+|``|``|
+|``|``|
+
 
 #### TODO
 `rm-lod:object/$object_id/height/value` \
