@@ -3,7 +3,7 @@
 |Abstraction|`http://rm-lod.org/thesauri/abstraction`|
 |Allegory|`http://collection.britishmuseum.org/id/thesauri/x13251`|
 |Animalistic|`http://collection.britishmuseum.org/id/thesauri/x12469`|
-|Military Art (батальный жанр)|`http://collection.britishmuseum.org/id/thesauri/x12993`|
+|Military Art<br />(батальный жанр)|`http://collection.britishmuseum.org/id/thesauri/x12993`|
 |Bible plot|`http://collection.britishmuseum.org/id/thesauri/x12542`|
 |Domestic genre|`http://collection.britishmuseum.org/id/thesauri/x12718`|
 |Illustration|`http://rm-lod.org/thesauri/illustration`|
@@ -14,5 +14,5 @@
 |Still life (натюрморт)|`http://collection.britishmuseum.org/id/thesauri/x13409`|
 |Landscape (пейзаж)|`http://collection.britishmuseum.org/id/thesauri/x12934`|
 |Portrait|`http://collection.britishmuseum.org/id/thesauri/x13360`|
-|Theatrical scenery|`DISCUSS`<br />http://rm-lod.org/thesauri/theatrical_scenery<br />`http://collection.britishmuseum.org/id/thesauri/x13450`|
+|Theatrical scenery|`DISCUSS`<br />`http://rm-lod.org/thesauri/theatrical_scenery`<br />`http://collection.britishmuseum.org/id/thesauri/x13450`|
 
