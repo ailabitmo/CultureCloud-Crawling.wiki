@@ -1,6 +1,6 @@
 | Class | URI  |
 |:------|:-----|
-|`E38_Image`|`rm-lod:image/$image_id`|
+|`E38_Image`|`http://heritage.vismart.biz/image/$object_id.jpg`|
 |`E22_Man-Made_Object`|`rm-lod:object/$object_id`|
 |`E12_Production`|`rm-lod:object/$object_id/production`|
 |`E54_Dimension`|`rm-lod:object/$object_id/width/$value`<br />`rm-lod:object/$object_id/height/$value`|
