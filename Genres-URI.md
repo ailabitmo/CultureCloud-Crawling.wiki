@@ -1,5 +1,7 @@
 From this page: http://rmgallery.ru/ru/genre
 
+`skos:inScheme <http://collection.britishmuseum.org/id/thesauri/subject>`
+
 |Genre|URI|
 |-----|---|
 |Abstraction|`http://rm-lod.org/thesauri/abstraction`|
