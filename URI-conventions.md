@@ -1,6 +1,6 @@
 | Class | URI  |
 |:------|:-----|
-|`E52_Time-Span`|`http://rm-lod.org/object/$object_id/production/date`|
+|`E52_Time-Span`|`rm-lod:object/$object_id/production/date`|
 |`E38_Image`|`http://heritage.vismart.biz/image/$object_id.jpg`|
 |`E22_Man-Made_Object`|`rm-lod:object/$object_id`|
 |`E12_Production`|`rm-lod:object/$object_id/production`|
