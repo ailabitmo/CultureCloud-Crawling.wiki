@@ -1,4 +1,4 @@
-`PREFIX cc: <http://culturecloud.ru/id/>
+`PREFIX cc: <http://culturecloud.ru/id/>`
 
 | Class | URI  |
 |:------|:-----|
