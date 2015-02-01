@@ -1,10 +1,12 @@
+`PREFIX cc: <http://culturecloud.ru/id/>
+
 | Class | URI  |
 |:------|:-----|
-|`E38_Image`|`http://heritage.vismart.biz/image/$object_id.jpg`|
-|`E22_Man-Made_Object`|`rm-lod:object/$object_id`|
-|`E12_Production`|`rm-lod:object/$object_id/production`|
-|`E54_Dimension`|`rm-lod:object/$object_id/width/$value`<br />`rm-lod:object/$object_id/height/$value`|
-|`E35_Title`|`rm-lod:object/$object_id/title/$title_id`|
-|`E21_Person`|`rm-lod:person/$person_id`|
-|`E82_Actor_Appellation`|`rm-lod:person/$author_id/appellation/$appellation_id`|
-|`E52_Time-Span`|`rm-lod:object/$object_id/production/date`|
+|`E38_Image`|`http://culturecloud.ru/image/$object_id.jpg`|
+|`E22_Man-Made_Object`|`cc:object/$object_id`|
+|`E12_Production`|`cc:object/$object_id/production`|
+|`E54_Dimension`|`cc:object/$object_id/width/$value`<br />`cc:object/$object_id/height/$value`|
+|`E35_Title`|`cc:object/$object_id/title/$title_id`|
+|`E21_Person`|`cc:person/$person_id`|
+|`E82_Actor_Appellation`|`cc:person/$author_id/appellation/$appellation_id`|
+|`E52_Time-Span`|`cc:object/$object_id/production/date`|
