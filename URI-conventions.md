@@ -1,4 +1,4 @@
-`PREFIX cc: <http://culturecloud.ru/id/>`<br />
+`PREFIX cc: <http://culturecloud.ru/resource/>`<br />
 `PREFIX cc_schema: <http://culturecloud.ru/schema/>`
 
 | Class | URI  |
